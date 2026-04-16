@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
   Drawer,
   Box,
@@ -9,7 +9,6 @@ import {
   ListItemButton,
   ListItemIcon,
   ListItemText,
-  useTheme,
   Divider,
   Avatar,
 } from '@mui/material';
@@ -30,8 +29,6 @@ interface NavigationDrawerProps {
 }
 
 const NavigationDrawer: React.FC<NavigationDrawerProps> = ({ open, onClose, onNavigate }) => {
-  const theme = useTheme();
-
   const menuItems = [
     { icon: <Home />, text: 'Accueil', section: 'home' },
     { icon: <Business />, text: 'Services', section: 'services' },

@@ -5,7 +5,6 @@ import {
   Typography,
   Button,
   Avatar,
-  Chip,
 } from '@mui/material';
 import {
   ArrowForward,

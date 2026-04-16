@@ -252,7 +252,7 @@ const MinimalFooter: React.FC = () => {
 
               {/* Social Links */}
               <Box sx={{ display: 'flex', gap: 2, mt: 4 }}>
-                {socialLinks.map((social, index) => (
+                {socialLinks.map((social) => (
                   <motion.div
                     key={social.label}
                     whileHover={{ scale: 1.15, y: -3 }}

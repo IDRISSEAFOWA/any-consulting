@@ -1,12 +1,12 @@
-import { translations } from '../data/translations';
-import type { Translations } from '../types/translations';
+// import { translations } from '../data/translations';
+// import type { Translations } from '../types/translations';
 
 export class I18nService {
   private currentLang: 'fr' | 'en' = 'fr';
-  private translations: Translations;
+  // private translations: Translations;
 
   constructor() {
-    this.translations = translations;
+    // this.translations = translations;
     this.loadSavedLanguage();
   }
 
@@ -27,19 +27,20 @@ export class I18nService {
     return this.currentLang;
   }
 
-  getTranslation(key: string): string | null {
-    const keys = key.split('.');
-    let value: any = this.translations[this.currentLang];
+  getTranslation(_key: string): string | null {
+    // const keys = key.split('.');
+    // let value: any = this.translations[this.currentLang];
     
-    for (const k of keys) {
-      if (value && typeof value === 'object' && k in value) {
-        value = value[k];
-      } else {
-        return null;
-      }
-    }
+    // for (const k of keys) {
+    //   if (value && typeof value === 'object' && k in value) {
+    //     value = value[k];
+    //   } else {
+    //     return null;
+    //   }
+    // }
     
-    return typeof value === 'string' ? value : null;
+    // return typeof value === 'string' ? value : null;
+    return null; // Temporarily disabled until translations are implemented
   }
 
   applyTranslations() {

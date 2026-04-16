@@ -9,7 +9,6 @@ import {
   IconButton,
   Chip,
   Button,
-  useTheme,
 } from '@mui/material';
 import {
   ArrowBack,
@@ -237,7 +236,7 @@ const SoftwareCarousel: React.FC = () => {
 
           {/* Cards */}
           <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: { xs: 2, md: 4 }, width: '100%', maxWidth: 1200, mx: 'auto', position: 'relative' }}>
-            {getVisibleCards().map((software, index) => {
+            {getVisibleCards().map((software) => {
               const isActive = software.position === 0;
               const isSide = Math.abs(software.position) === 1;
               
