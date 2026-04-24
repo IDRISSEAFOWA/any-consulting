@@ -166,6 +166,8 @@ const MinimalFooter: React.FC = () => {
                   'Service Informatique',
                   'Vente Matériel',
                   'Vente Téléphone',
+                  'Vente Matériel Vidéo Surveillance',
+                  'Vente Matériel Téléphonie IP',
                 ].map((service, index) => (
                   <Typography
                     key={index}
@@ -219,7 +221,7 @@ const MinimalFooter: React.FC = () => {
                       fontWeight: 500,
                     }}
                   >
-                    contact@anyconsulting.com
+                    contact@anyconsultings.com
                   </Typography>
                 </Box>
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
@@ -232,7 +234,7 @@ const MinimalFooter: React.FC = () => {
                       fontWeight: 500,
                     }}
                   >
-                    +225 00 00 00 00
+                    +237 675 94 90 94
                   </Typography>
                 </Box>
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
@@ -245,7 +247,7 @@ const MinimalFooter: React.FC = () => {
                       fontWeight: 500,
                     }}
                   >
-                    Douala, Cameroun
+                    Douala - Cameroun - Ngoma pk16
                   </Typography>
                 </Box>
               </Box>

@@ -47,17 +47,17 @@ const ContactForm: React.FC = () => {
     {
       icon: <Email />,
       label: 'Email',
-      value: 'contact@anyconsulting.com',
+      value: 'contact@anyconsultings.com',
     },
     {
       icon: <Phone />,
       label: 'Téléphone',
-      value: '+225 00 00 00 00',
+      value: '+237 675 94 90 94',
     },
     {
       icon: <LocationOn />,
       label: 'Adresse',
-      value: 'Abidjan, Côte d\'Ivoire',
+      value: 'Douala - Cameroun - Ngoma pk16',
     },
   ];
 
@@ -67,6 +67,8 @@ const ContactForm: React.FC = () => {
     'Service Informatique',
     'Vente Matériel',
     'Vente Téléphone',
+    'Vente Matériel Vidéo Surveillance',
+    'Vente Matériel Téléphonie IP',
     'Autre',
   ];
 

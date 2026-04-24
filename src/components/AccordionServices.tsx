@@ -99,6 +99,36 @@ const AccordionServices: React.FC = () => {
       ],
       color: '#006b71',
     },
+    {
+      id: 'panel6',
+      icon: <Computer />,
+      title: 'Vente Matériel et Accessoire Vidéo Surveillance',
+      subtitle: 'Sécurité avancée',
+      description: 'Solutions complètes de vidéosurveillance pour sécuriser vos locaux et protéger vos biens avec des équipements de haute qualité.',
+      features: [
+        'Caméras IP et analogiques',
+        'Systèmes DVR/NVR',
+        'Détection de mouvement',
+        'Surveillance à distance',
+        'Installation et maintenance'
+      ],
+      color: '#008d93',
+    },
+    {
+      id: 'panel7',
+      icon: <IntegrationInstructions />,
+      title: 'Vente Matériel et Accessoire Téléphonie IP',
+      subtitle: 'Communication professionnelle',
+      description: 'Équipements de téléphonie IP pour une communication fluide et professionnelle au sein de votre entreprise.',
+      features: [
+        'Téléphones IP professionnels',
+        'Centrales téléphoniques (PBX)',
+        'Passerelles VoIP',
+        'Casques et accessoires',
+        'Configuration et support'
+      ],
+      color: '#004d52',
+    },
   ];
 
   const handleChange = (panel: string) => (_event: React.SyntheticEvent, isExpanded: boolean) => {
